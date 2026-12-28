@@ -1,0 +1,12 @@
+{
+  "name": "course-kit",
+  "displayName": "Course Kit",
+  "version": "1.1.0",
+  "description": "End-to-end L&D engineering toolkit for authoring, illustrating, simulating, and auditing technical courses with intuition-first clarity and deterministic QA.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Bootstrap a new technical course architecture, syllabus, and shared synthetic dataset plan",
+    "Run a blind 6-axis quality audit and deterministic linter across our course lessons",
+    "Simulate three junior learner personas on Lesson 1 and generate an Author Traffic-Light Triage"
+  ]
+}

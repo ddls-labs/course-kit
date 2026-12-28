@@ -1,0 +1,36 @@
+{
+  "course_title": "{{COURSE_TITLE}}",
+  "target_hours": "{{TARGET_HOURS}}",
+  "golden_master_lesson": "modules/01_problem_framing/README.md",
+  "capstone_module_prefix": "{{CAPSTONE_PREFIX}}_",
+  "figure_width_px": 2992,
+  "min_figures_per_lesson": 3,
+  "max_figures_per_lesson": 6,
+  "quiz_questions_per_lesson": 7,
+  "quiz_max_option_spread_warn": 8,
+  "quiz_max_option_spread_error": 12,
+  "required_h3_in_summary": [
+    "### Summary Checklist",
+    "### Scope Boundary",
+    "### Further Reading & Official Docs",
+    "### Where to Go Deeper",
+    "### Knowledge Check"
+  ],
+  "forbidden_headings": [
+    "### Mini-Exercise"
+  ],
+  "code_budget": {
+    "expected_python_blocks_in_practical": 2,
+    "poor_max_ast_statements": 14,
+    "improved_max_ast_statements": 16,
+    "max_physical_lines": 24,
+    "max_line_width": 100,
+    "lesson_overrides": {}
+  },
+  "canonical_data_dir": "data/raw",
+  "id_prefixes": [],
+  "banned_tokens": [],
+  "disallowed_word_rules": [],
+  "friction_lexicon_extra": [],
+  "author_signatures": []
+}

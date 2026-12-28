@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- 10% safe margin baked in (content sits inside 28..228) -->
+  <rect x="28" y="28" width="200" height="200" rx="44" fill="#0F172A" stroke="#38BDF8" stroke-width="8"/>
+  <!-- Stacked connected floors ("one multi-story building") -->
+  <rect x="64" y="162" width="128" height="26" rx="8" fill="#0B66C3"/>
+  <rect x="64" y="124" width="128" height="26" rx="8" fill="#0EA5E9"/>
+  <rect x="64" y="86" width="92" height="26" rx="8" fill="#38BDF8"/>
+  <!-- Verification checkmark badge on top floor -->
+  <circle cx="180" cy="86" r="24" fill="#15803D" stroke="#F8FAFC" stroke-width="5"/>
+  <path d="M170 86.5L177 93.5L191 79.5" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
